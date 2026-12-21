@@ -266,7 +266,7 @@
       missOk = m <= TOL;
       if (!(countOk && missOk)) {
         if (genExtra > TOL || b.duplicate) fixes.push("請分別打包不同 baseline 字體");
-        if (m) fixes.push(`缺字內容：${esc(missing.slice(0, 80).join(""))}${m > 80 ? "……" : ""}`);
+        if (m) fixes.push(`缺字內容：${esc(missing.slice(0, 40).join(""))}${m > 40 ? "……" : ""}`);
       }
     }
     const done = countOk && missOk, name = esc(b.file);
